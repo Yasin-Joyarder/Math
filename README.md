@@ -1,2 +1,2 @@
 # Math
-This repository is bulid for storing the programming implemantion of some important math formula.
+This repository is built for storing the programming implementation of some important mathematical formulas.
